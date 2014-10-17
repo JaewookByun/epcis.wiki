@@ -1,14 +1,12 @@
-# Welcome to the epcis wiki!
-# Installation Page
-
 # Environment
 * Java 1.7 - [JAVA SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * Tomcat 7 - [Tomcat](http://tomcat.apache.org/)
 * Springframework 4 - [Springframework](http://projects.spring.io/spring-framework/)
 * MongoDB 2.6.4 - [MongoDB](http://www.mongodb.org/)
+* RabbitMQ - [RabbitMQ](http://www.rabbitmq.com/)
 
 # Installation
-1. Install Tomcat, MongoDB
+1. Install Tomcat, MongoDB, RabbitMQ
 2. Install Eclipse
 3. Get my project
    > git clone "https://github.com/JaewookByun/epcis.git"
