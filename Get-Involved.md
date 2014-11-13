@@ -16,3 +16,7 @@ As you can see MongoCaptureUtil.java and org.oliot.epcis.serde.mongodb, I levera
 
 When it comes to Query Interface, you can also find above branch logic in both RESTLikeQueryService and SoapQueryService. Like Capture Interface, you are only permitted for insert in else statements to query event or masterdata. Also, you are only permitted for using org.oliot.epcis.service.query.{backend} (i.e. org.oliot.epcis.service.query.mysql or org.oliot.epcis.service.query.cassandra) to write a query logic.
 
+### Branch Strategy
+Clone my project and Create your Branch (e.g. MySQL).
+Use permitted package and Java class.
+After finishing and testing it, your code will be merged
