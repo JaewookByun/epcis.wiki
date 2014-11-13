@@ -2,7 +2,8 @@
 Currently, you can get involved only in Multi-backend Support. 
 Since this project is open only for collaborators, please contact me via bjw0829@gmail.com if interested.
 
-### Multi-backend Support (1. MySQL, 2. Cassandra, 3. Others)
+### Multi-backend Support 
+(1. MySQL, 2. Cassandra, 3. Others)
 Currently, we support MongoDB as a first backend repository due to its flexibility and scalability.
 For the back-end configurability, there is 'Configuration.json' in webapp/WEB-INF.
 You can change MongoDB to other backend (i.e. MySQL, Cassandra) <-- Please use this name
