@@ -3,7 +3,6 @@
 * Tomcat 7 - [Tomcat](http://tomcat.apache.org/)
 * Springframework 4 - [Springframework](http://projects.spring.io/spring-framework/)
 * MongoDB 2.6.4 - [MongoDB](http://www.mongodb.org/)
-* RabbitMQ - [RabbitMQ](http://www.rabbitmq.com/)
 
 # Installation
 1. Install Tomcat, MongoDB, RabbitMQ
