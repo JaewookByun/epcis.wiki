@@ -5,9 +5,9 @@
 * MongoDB 2.6.4 - [MongoDB](http://www.mongodb.org/)
 
 # Installation
-1. Install Tomcat, MongoDB, RabbitMQ
+1. Install Tomcat, MongoDB
 2. Install Eclipse
-3. Get my project
+3. Get the project
    > git clone "https://github.com/JaewookByun/epcis.git"
 4. Import Maven Project
    Project Explorer - right click - import - 
