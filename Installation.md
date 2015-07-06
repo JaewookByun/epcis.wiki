@@ -4,7 +4,7 @@
 * Springframework 4 - [Springframework](http://projects.spring.io/spring-framework/)
 * MongoDB 2.6.4 - [MongoDB](http://www.mongodb.org/)
 
-# Installation
+# Setting up Maven Project
 1. Install Tomcat, MongoDB
 2. Install Eclipse
 3. Get the project
@@ -17,6 +17,11 @@
    In the project explorer - epcis - right click - Maven - Update Projects
    In the project explorer - epcis - right click - Run as - Maven Clean
    In the project explorer - epcis - right click - Run as - Maven Install
+
+# Running EPCIS
+1. Run MongoDB
+   - For distributed setting, please see 'Basic Distributed Setting'
+2. Run EPCIS on tomcat
 
 # Tutorial
 There are two methods to use EPCIS ( SOAP based , REST based )
