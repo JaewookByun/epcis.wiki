@@ -1,12 +1,16 @@
 ### Basic Distributed Setting
 It is a minimal distributed setting for MongoDB.
+
 Also, it is just for reference,
 since each user or developer may have one's event management strategy.
+
 (e.g. indexing on timestamp or sharding-key on Mongo object id)
 
 ### Prepare a sharding
 Make a directory for logging as [l]
+
 Make three directories for three mongo daemons as [d1] [d2] [d3]
+
 Make a directory for configuration server as [c]
 
 ### Run distributed MongoDB
