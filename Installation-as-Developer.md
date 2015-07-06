@@ -1,10 +1,10 @@
-# Environment
+### Environment
 * Java 1.7 - [JAVA SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * Tomcat 7 - [Tomcat](http://tomcat.apache.org/)
 * Springframework 4 - [Springframework](http://projects.spring.io/spring-framework/)
 * MongoDB 2.6.4 - [MongoDB](http://www.mongodb.org/)
 
-# Setting up Maven Project
+### Setting up Maven Project
 1. Install Tomcat, MongoDB
 2. Install Eclipse
 3. Get the project
@@ -18,12 +18,12 @@
    In the project explorer - epcis - right click - Run as - Maven Clean
    In the project explorer - epcis - right click - Run as - Maven Install
 
-# Running EPCIS
+### Running EPCIS
 1. Run MongoDB
    - For distributed setting, please see 'Basic Distributed Setting'
 2. Run EPCIS on tomcat
 
-# Tutorial
+### Tutorial
 There are two methods to use EPCIS ( SOAP based , REST based )
 Once installing and starting epcis server, see main page (i.e. index.html)
 This page introduces epcis services regarding two web services
