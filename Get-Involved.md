@@ -1,9 +1,7 @@
 ### Oliot EPCIS Project
-> Currently, you can get involved only in Multi-backend Support. 
-> Since this project is open only for collaborators, please contact me via bjw0829@gmail.com or bjw0829@kaist.ac.kr if interested.
-
+> Here is(are) open issue(s)
 ### Multi-backend Support 
-### (1. MySQL, 2. Cassandra, 3. Others)
+### (1. Cassandra, 2. Others)
 > Currently, we support MongoDB as a first backend repository due to its flexibility and scalability.
 > For the back-end configurability, there is 'Configuration.json' in webapp/WEB-INF.
 > You can change MongoDB to other backend (i.e. MySQL, Cassandra) <-- Please use this name
@@ -23,4 +21,4 @@
 ### Branch Strategy
 > Folk my project and Create your Branch (e.g. MySQL).
 > Use permitted package and Java class.
-> After finishing and testing it, your code will be merged
+> After finishing and testing it, please pull-request
