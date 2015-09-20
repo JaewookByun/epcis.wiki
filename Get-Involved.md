@@ -19,6 +19,6 @@
 > org.oliot.epcis.service.query.mysql or org.oliot.epcis.service.query.cassandra) to write a query logic.
 
 ### Branch Strategy
-> Folk my project and Create your Branch (e.g. MySQL).
-> Use permitted package and Java class.
-> After finishing and testing it, please pull-request
+> Folk my project)
+> Use permitted package and Java class
+> After finishing and testing it, pull-request
