@@ -1,6 +1,7 @@
 ### Version 1.1.3 ###
 - Servlet 3.1 updated with Tomcat 8 container
 - Asynchronous capture supported
+- MongoDB Backend Updated ( Now, we support 3.x version )
 - Thanks to [Sungpil Woo](https://github.com/woosungpil)
 
 ### Version 1.1.2 ###
