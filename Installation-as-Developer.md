@@ -1,8 +1,8 @@
 ### Environment
 * Java 1.7 - [JAVA SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* Tomcat 7 - [Tomcat](http://tomcat.apache.org/)
+* Tomcat 8 - [Tomcat](http://tomcat.apache.org/)
 * Springframework 4 - [Springframework](http://projects.spring.io/spring-framework/)
-* MongoDB 2.6.4 - [MongoDB](http://www.mongodb.org/)
+* MongoDB 3.0.4 - [MongoDB](http://www.mongodb.org/)
 
 ### Setting up Maven Project
 1. Install Tomcat, MongoDB
