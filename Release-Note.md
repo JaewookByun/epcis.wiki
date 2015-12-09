@@ -1,3 +1,18 @@
+### Version 1.1.6 ###
+- Barcode supported in EPC, EPCClass, ReadPoint, BizLocation Fields
+
+### Version 1.1.5 ###
+- GS1 Code Parser now supports GTIN
+- Master Data Logic Enhanced
+- Minor poll result format error fixed
+- ILMD supported
+
+### Version 1.1.4 ###
+- GS1 Code Parser (gcp) implemented ( Now, you need to install gcp project )
+- Code Parser Service supported
+- Access Control supported, leveraging Facebook 
+- Return type of REST API awareable
+
 ### Version 1.1.3 ###
 - Servlet 3.1 updated with Tomcat 8 container
 - Asynchronous capture supported
