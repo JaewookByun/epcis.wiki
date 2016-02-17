@@ -9,6 +9,7 @@
 2. Install Eclipse
 3. Get the project
    > git clone "https://github.com/JaewookByun/epcis.git"
+
    > git clone "https://github.com/JaewookByun/gcp"     ( new dependency since v1.1.4 )
 4. Import Maven Project
    Project Explorer - right click - import - 
