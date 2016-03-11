@@ -1,5 +1,5 @@
 ### Oliot EPCIS Repository ###
-Copyright (C) 2014 Jaewook Jack Byun
+Copyright (C) 2014-2016 Jaewook Byun
 
 > This project is part of Oliot (oliot.org), pursuing the implementation of
 > Electronic Product Code Information Service(EPCIS) v1.1 specification in
