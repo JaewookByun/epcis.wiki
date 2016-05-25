@@ -1,8 +1,8 @@
 ### Environment
-* Java 1.7 - [JAVA SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* Java 1.8 - [JAVA SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * Tomcat 8 - [Tomcat](http://tomcat.apache.org/)
 * Springframework 4 - [Springframework](http://projects.spring.io/spring-framework/)
-* MongoDB 3.0.4 - [MongoDB](http://www.mongodb.org/)
+* MongoDB 3.2 - [MongoDB](http://www.mongodb.org/)
 
 ### Setting up Maven Project
 1. Install Tomcat, MongoDB
@@ -10,7 +10,6 @@
 3. Get the project
    > git clone "https://github.com/JaewookByun/epcis.git"
 
-   > git clone "https://github.com/JaewookByun/gcp"     ( new dependency since v1.1.4 )
 4. Import Maven Project
    Project Explorer - right click - import - 
    - Existing Maven Projects - Next
