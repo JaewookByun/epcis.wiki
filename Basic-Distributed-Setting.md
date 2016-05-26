@@ -1,3 +1,5 @@
+> Not working for mongodb v3.2
+
 ### Basic Distributed Setting
 > It is a minimal distributed setting for MongoDB.
 
@@ -51,3 +53,4 @@ db.runCommand({shardcollection:'epcis.TransactionEvent', key:{_id:1}});
 db.runCommand({shardcollection:'epcis.TransformationEvent', key:{_id:1}});
 
 ```
+
