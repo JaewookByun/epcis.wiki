@@ -49,9 +49,11 @@ mongos> use admin
 mongos> db.runCommand({addshard:'localhost:10000'});
 mongos> db.runCommand({addshard:'localhost:20000'});
 mongos> db.runCommand({addshard:'localhost:30000'});
+
 # Make 'epcis' database become sharding-enabled
 
 mongos> db.runCommand({enablesharding:'epcis'});
+
 # Make each collection in 'epcis' database become shard-ed-collection
 # In this script, I use sharding-key as Mongo object id
 
