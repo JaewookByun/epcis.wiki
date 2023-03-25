@@ -1,4 +1,4 @@
-    # Oliot EPCIS 2.0
+# Oliot EPCIS 2.0
 
 An international standard, GS1 EPCIS, has enabled standardized information integration and sharing for supply chains and logistics, and  takes a new turn in the era of the Internet of Things by ratifying the major release v2.0 since the last ratification in 2016.  The official support for sensor data and Semantic Web technologies of the release as well as the legacy of GS1 would be the cornerstone for information systems that seek interoperability of data in the era. 
 
